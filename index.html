@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="top">
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Hi, I am</h1>
+            <h2 class="animated-text">Full Stack Developer</h2>
+
+            <p>
+                Building modern web applications with MERN stack.
+            </p>
+        </div>
+
+        <div class="hero-image">
+            <svg viewBox="0 0 300 220" role="img"
+                 aria-label="Illustration of a professional person">
+                <ellipse cx="150" cy="110" rx="145" ry="105"
+                         fill="#d5e8ff"/>
+
+                <path d="M35 220 Q35 160 100 150
+                         L200 150 Q265 160 265 220"
+                      fill="#668fa9"/>
+
+                <path d="M105 145 L150 205 L195 145
+                         L180 220 L120 220 Z"
+                      fill="#ffffff"/>
+
+                <path d="M140 180 L150 205 L160 180
+                         L150 170 Z"
+                      fill="#e87986"/>
+
+                <rect x="115" y="90" width="70" height="75"
+                      rx="28" fill="#ffd9cc"/>
+
+                <path d="M112 115 Q100 65 145 65
+                         Q190 60 190 110
+                         L180 105 Q175 85 160 90
+                         L135 85 Q125 105 112 100 Z"
+                      fill="#526e7d"/>
+
+                <path d="M105 150 L85 165 L100 190
+                         L120 170 Z"
+                      fill="#668fa9"/>
+
+                <path d="M195 150 L215 165 L200 190
+                         L180 170 Z"
+                      fill="#668fa9"/>
+            </svg>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <h2>About Me</h2>
+
+        <p>
+            Hello! My name is Your Name, and I am currently learning
+            web development. This is my first portfolio website
+            where I showcase my passion for creating interactive
+            and responsive web pages. I am a student and enjoy
+            learning new technologies. My goal is to become a
+            skilled developer and create innovative projects.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <h2>My Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Beginner</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Learning</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <h2>My Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A simple HTML & CSS webpage.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>A responsive portfolio website.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <h2>Contact Me</h2>
+
+        <form class="contact-form"
+              onsubmit="event.preventDefault();
+              document.getElementById('form-message').textContent =
+              'Thank you! Your form has been submitted.';">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      placeholder="Write your message"
+                      rows="3" required></textarea>
+
+            <button type="submit">Send</button>
+
+            <p id="form-message" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#top" class="back-to-top">↑ Back to Top</a>
+
+</body>
+</html>
